@@ -1,0 +1,6 @@
+{
+  "name": "Duel na stazi",
+  "description": "Izaberite između Kimija Antonellija i Maxa Verstappena, odaberite stazu i pripremite se za trku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
